@@ -35,7 +35,12 @@
    </ItemGroup>
 
    <ItemGroup>
+      <PackageReference Include="Be.Stateless.Extensions"/>
+      <PackageReference Include="Microsoft.EntityFrameworkCore"/>
+      <PackageReference Include="Microsoft.EntityFrameworkCore.Relational"/>
       <PackageReference Include="Microsoft.SourceLink.GitHub"/>
+      <PackageReference Include="Yuma.Ddd.Abstractions"/>
+      <PackageReference Include="Yuma.Persistence.Abstractions"/>
    </ItemGroup>
 
 </Project>

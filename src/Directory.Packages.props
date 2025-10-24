@@ -8,11 +8,16 @@
       <PackageVersion Include="AutoFixture" Version="4.18.1"/>
       <PackageVersion Include="AutoFixture.AutoMoq" Version="4.18.1"/>
       <PackageVersion Include="AutoFixture.Xunit2" Version="4.18.1"/>
+      <PackageVersion Include="Be.Stateless.Extensions" Version="3.1.0-dotnet9.3"/>
       <PackageVersion Include="coverlet.collector" Version="6.0.4">
          <PrivateAssets>all</PrivateAssets>
          <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       </PackageVersion>
       <PackageVersion Include="FluentAssertions" Version="8.8.0"/>
+      <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="9.0.10"/>
+      <PackageVersion Include="Microsoft.EntityFrameworkCore.InMemory" Version="9.0.10"/>
+      <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.10"/>
+      <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.10"/>
       <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.0.0"/>
       <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="8.0.0">
          <PrivateAssets>all</PrivateAssets>
@@ -28,5 +33,8 @@
          <PrivateAssets>all</PrivateAssets>
          <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       </PackageVersion>
+      <PackageVersion Include="Yuma.Ddd.Abstractions" Version="1.0.0-preview.5"/>
+      <PackageVersion Include="Yuma.Persistence.Abstractions" Version="1.0.0-preview.4"/>
+      <PackageVersion Include="Yuma.Unit" Version="1.0.0"/>
    </ItemGroup>
 </Project>
